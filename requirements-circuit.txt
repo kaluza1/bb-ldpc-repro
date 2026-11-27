@@ -1,0 +1,9 @@
+-r requirements.txt
+stim==1.16.0
+relay-bp==0.2.2
+qldpc==0.3.2
+qiskit==2.5.1
+gcol==1.4.2
+networkx==3.6.1
+ortools==9.15.6755
+sympy==1.14.0

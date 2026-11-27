@@ -1,0 +1,37 @@
+{
+  "target": 0.01,
+  "per_arm_alpha": 0.0125,
+  "lower_alternatives": [0.0005, 0.0016, 0.004],
+  "upper_target": 0.05,
+  "comparisons": [
+    {
+      "code": "Gross", "instruction": "I",
+      "long_low": {"p": 0.0035072951739618407, "n": 517, "available": 520, "failure_positions": []},
+      "near_low": {"p": 1.429331644523021e-5, "n": 517, "available": 710, "failure_positions": []},
+      "long_high": {"p": 0.007014590347923681, "n": 11, "failures": 4, "test": "mixture", "alternatives": [0.10, 0.18, 0.27, 0.45]},
+      "near_high": {"p": 2.8036889950259259e-5, "n": 9, "failures": 4, "test": "mixture", "alternatives": [0.10, 0.18, 0.27, 0.45]}
+    },
+    {
+      "code": "Gross", "instruction": "M",
+      "long_low": {"p": 0.0027, "n": 1224, "available": 1311, "failure_positions": [81, 223, 548]},
+      "near_low": {"p": 2.9e-5, "n": 517, "available": 629, "failure_positions": []},
+      "long_high": {"p": 0.00405, "n": 49, "failures": 9, "test": "mixture", "alternatives": [0.10, 0.18, 0.27]},
+      "near_high": {"p": 5.4e-5, "n": 14, "failures": 5, "test": "mixture", "alternatives": [0.10, 0.18, 0.27]}
+    },
+    {
+      "code": "Two-Gross", "instruction": "I",
+      "long_low": {"p": 0.004364525139664804, "n": 517, "available": 522, "failure_positions": []},
+      "near_low": {"p": 8.086738583725465e-6, "n": 778, "available": 778, "failure_positions": [239]},
+      "long_high": {"p": 0.006498292985723153, "n": 9, "failures": 4, "test": "mixture", "alternatives": [0.10, 0.18, 0.27, 0.45, 0.65]},
+      "near_high": {"p": 1.1659948655604158e-5, "n": 5, "failures": 3, "test": "mixture", "alternatives": [0.10, 0.18, 0.27, 0.45, 0.65]}
+    },
+    {
+      "code": "Two-Gross", "instruction": "M",
+      "long_low": {"p": 0.0035, "n": 517, "available": 522, "failure_positions": []},
+      "near_low": {"p": 4.8e-6, "n": 517, "available": 520, "failure_positions": []},
+      "long_high": {"p": 0.0048, "n": 12, "failures": 5, "test": "mixture", "alternatives": [0.12, 0.20, 0.30, 0.50],
+                    "fresh_alpha": 0.003, "prior_fixed_test": {"n": 48, "rejection_failures": 7}},
+      "near_high": {"p": 6.4e-6, "n": 16, "failures": 5, "test": "exact_binomial"}
+    }
+  ]
+}

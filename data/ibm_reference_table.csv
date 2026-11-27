@@ -1,0 +1,7 @@
+architecture,code,connectivity,total_physical_qubits,reported_p_TFIM999
+BB-LDPC,Gross,long-range,4817,2.0855e-5
+Surface,d=7,local-2D,10610,1.3290e-5
+Surface,d=9,local-2D,17010,5.4762e-5
+BB-LDPC,Two-Gross,long-range,8138,7.3220e-4
+Surface,d=17,local-2D,58263,5.8915e-4
+Surface,d=19,local-2D,72663,7.8450e-4

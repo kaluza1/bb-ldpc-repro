@@ -1,0 +1,2 @@
+-r requirements-circuit.txt
+cudaq-qec-cu12==0.8.1
